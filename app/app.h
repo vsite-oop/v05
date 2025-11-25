@@ -11,7 +11,6 @@ namespace vsite::oop::v5
 		double m_diameter;
 	public:
 		explicit tire(double diameter_cm);
-		tire() = delete;
 		double diameter() const;
 	};
 
@@ -19,7 +18,6 @@ namespace vsite::oop::v5
 		int m_year;
 	public:
 		explicit vehicle(int year);
-		vehicle() = delete;
 		int year() const;
 	};
 
@@ -27,7 +25,6 @@ namespace vsite::oop::v5
 		double m_price;
 	public:
 		explicit product(double price_hrk);
-		product() = delete;
 		double price() const;
 	};
 
@@ -35,7 +32,6 @@ namespace vsite::oop::v5
 		tire m_tire;
 	public:
 		explicit car(int year, double price_hrk, double tire_diameter_cm);
-		car() = delete;
 		double tire_diameter() const;
 	};
 }

@@ -4,11 +4,11 @@
 namespace vsite::oop::v5
 {
 	double operator"" _inch(unsigned long long v) {
-		return static_cast<double>(v) * 2.54;
+		return v * 2.54;
 	}
 
 	double operator"" _eur(unsigned long long v) {
-		return static_cast<double>(v) * 7.5345;
+		return v * 7.5345;
 	}
 
 	tire::tire(double diameter_cm)
